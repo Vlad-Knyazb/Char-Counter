@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Счётчик символов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Счётчик символов</h2>
+        <textarea id="textInput" placeholder="Введите текст сюда..." maxlength="50"></textarea>
+        <div class="counters">
+            <div class="counter-box">
+                <span class="label">Всего: </span>
+                <span class="value" id="usedCount">0</span>
+            </div>
+            <div class="counter-box">
+                <span class="label">Осталось: </span>
+                <span class="value" id="remainingCount">50</span>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
